@@ -15,6 +15,7 @@
 ---
 
 ## 🔥 News
+* **`2026.12.19`** 🌟 [**Gemini Helium**](https://deepmind.google/models/model-cards/gemini-helium/) has used our Video-MME-v2 as the benchmark of multimodal understanding.
 * **`2026.08.05`** 🚀 EvalScope now supports one-command evaluation for Video-MME-v2 with OpenAI-compatible model endpoints and standardized reports. See the [EvalScope guide](https://evalscope.readthedocs.io/en/latest/benchmarks/videomme_v2.html).
 * **`2026.05.22`** 🔧 Updated the standalone evaluation script to report both grouped score and accuracy. Task types are now available for Q1-Q3 in logic groups.
 * **`2026.04.07`** 🌟 We are very proud to launch Video-MME-v2, built upon over **3,300 human-hours** annotation. At this key moment in the evolution of video understanding, we aim to share our thinking on the next generation of evaluation paradigms and to help drive higher-quality technical iteration for video understanding models.
