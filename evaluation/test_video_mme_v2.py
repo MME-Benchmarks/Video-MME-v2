@@ -87,7 +87,7 @@ def extract_frames(video_path, nframe=0, fps=-1, cache_dir=None):
     frame_dir = osp.join(cache_dir, vid_name)
     os.makedirs(frame_dir, exist_ok=True)
 
-    tag = f'n{nframe}' if nframe > 0 else f'fps{fps}'
+    tag = f'fps{fps}' if fps > 0 else f'n{nframe}'
     frame_paths = [osp.join(frame_dir, f'frame_{tag}_{i:04d}.jpg') for i in range(len(indices))]
 
     # Only extract if not all cached
@@ -489,7 +489,7 @@ def main():
     # ── Output path ──
     if args.output is None:
         tag = osp.basename(args.model.rstrip('/'))
-        suffix_parts = [f'{args.nframe}frame' if args.nframe > 0 else f'{args.fps}fps']
+        suffix_parts = [f'{args.fps}fps' if args.fps > 0 else f'{args.nframe}frame']
         if args.with_subtitle:
             suffix_parts.append('subs_interleave' if args.subtitle_interleave else 'subs')
         if args.reasoning:
